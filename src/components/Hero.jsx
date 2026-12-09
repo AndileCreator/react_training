@@ -1,4 +1,5 @@
 import React from "react";
+import HeroImage from "../assets/images/hero.jpg";
 import Button from "../UI/Button";
 
 export default function Hero() {
@@ -7,7 +8,7 @@ export default function Hero() {
       <div className=" h-120 relative">
         <img
           className="object-cover h-full w-screen"
-          src="https://images.unsplash.com/photo-1681505531034-8d67054e07f6?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+          src={HeroImage}
           alt="hero image"
         />
         <div className="flex absolute  top-20 items-center justify-between  gap-10  text-white w-full ">
