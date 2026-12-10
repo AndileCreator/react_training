@@ -10,7 +10,7 @@ function App() {
         <Navbar />
         <Hero />
         <Bottom />
-       
+        <Card />
       </div>
     </section>
   );
