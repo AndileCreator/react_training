@@ -5,6 +5,7 @@ import Search from "./components/Search";
 import Appointments from "./components/Appointments";
 import Services from "./components/Services";
 import Template from "./UI/Template";
+import BottomNav from "./components/BottomNav";
 
 function App() {
   return (
@@ -39,6 +40,7 @@ function App() {
           rating="4.8"
           typeOfDoctor="Dermatologist"
         />
+        <BottomNav />
       </div>
     </section>
   );
